@@ -5,7 +5,7 @@
 * https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf
 * https://www.caixa.gov.br/Downloads/educacao-financeira-cartilhas/CARTILHA1_EDUCACAO_FINANCEIRA.pdf
 
-
+O material apresentado é uma cartilha de educação financeira produzida pela Fundação Banco do Brasil para o projeto Moradia Urbana com Tecnologia Social (MUTS). O guia orienta voluntários na condução de oficinas destinadas a famílias de baixa renda, focando no planejamento do orçamento doméstico e no consumo consciente. A estrutura pedagógica é dividida em três eixos principais: a percepção do indivíduo como consumidor, o processo de mudança comportamental e a formação de um poupador. Por meio de dinâmicas de grupo e rodas de conversa, o conteúdo busca empoderar os participantes, diferenciando desejos de necessidades reais para a realização de sonhos. Além do roteiro de atividades, o documento detalha a equipe administrativa e a metodologia necessária para sensibilizar comunidades vulneráveis sobre o uso responsável do dinheiro.
 Os três arquivos fornecidos detalham o assunto financeiro sob as perspectivas da CAIXA Econômica Federal, da Fundação Banco do Brasil e do Banco Central do Brasil. Cada instituição foca em diferentes níveis de profundidade, desde conceitos básicos e serviços bancários até comportamentos de consumo e gestão técnica de investimentos e riscos.
 Abaixo, apresento a análise detalhada do que cada banco traz sobre o assunto:
 
